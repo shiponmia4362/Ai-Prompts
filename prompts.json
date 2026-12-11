@@ -3699,12 +3699,15 @@
         },
         {
           "name": "Lyrics & Style For Bangla Rhymes"
+        },
+        {
+          "name": "Bangla Rhymes"
         }
       ]
     }
   ],
   "lockedCategories": {},
   "lockedSubcategories": {},
-  "lastUpdate": "2026-12-11T14:43:31.209Z",
+  "lastUpdate": "2026-12-11T17:59:15.137Z",
   "version": 6
 }
