@@ -3680,12 +3680,15 @@
       "subs": [
         {
           "name": "image & Video info For Bangla Rhymes"
+        },
+        {
+          "name": "Lyrics & Style For Bangla Rhymes"
         }
       ]
     }
   ],
   "lockedCategories": {},
   "lockedSubcategories": {},
-  "lastUpdate": "2026-12-11T14:36:28.205Z",
+  "lastUpdate": "2026-12-11T14:37:37.249Z",
   "version": 6
 }
