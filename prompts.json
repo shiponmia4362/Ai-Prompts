@@ -3677,11 +3677,15 @@
     },
     {
       "name": "Toontooni World Youtube Channel",
-      "subs": []
+      "subs": [
+        {
+          "name": "Lyrics and Style"
+        }
+      ]
     }
   ],
   "lockedCategories": {},
   "lockedSubcategories": {},
-  "lastUpdate": "2026-12-11T14:29:15.292Z",
+  "lastUpdate": "2026-12-11T14:30:43.682Z",
   "version": 6
 }
