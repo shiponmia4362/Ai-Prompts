@@ -3757,12 +3757,15 @@
       "subs": [
         {
           "name": "Class One"
+        },
+        {
+          "name": "Class Two"
         }
       ]
     }
   ],
   "lockedCategories": {},
   "lockedSubcategories": {},
-  "lastUpdate": "2026-12-12T13:53:56.177Z",
+  "lastUpdate": "2026-12-12T13:54:11.744Z",
   "version": 6
 }
