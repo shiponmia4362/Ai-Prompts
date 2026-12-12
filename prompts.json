@@ -3766,12 +3766,15 @@
         },
         {
           "name": "Class Four"
+        },
+        {
+          "name": "Class Five"
         }
       ]
     }
   ],
   "lockedCategories": {},
   "lockedSubcategories": {},
-  "lastUpdate": "2026-12-12T13:54:47.129Z",
+  "lastUpdate": "2026-12-12T13:55:05.368Z",
   "version": 6
 }
