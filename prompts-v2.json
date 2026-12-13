@@ -16,7 +16,7 @@
       "id": "cy3b0wsh4mxlihqz5",
       "name": "English Rhymes Prompt",
       "parentId": "cjfn8cme5mxlichiq",
-      "order": 2
+      "order": 1
     },
     {
       "id": "czpax6v13mxlw7txf",
@@ -153,8 +153,8 @@
     {
       "id": "cqg18ww0hmxm6v1b7",
       "name": "দ্বিতীয় শ্রেণী",
-      "parentId": "cjfn8cme5mxlichiq",
-      "order": 1
+      "parentId": "cpxtppp1wmxliefje",
+      "order": 2
     }
   ],
   "prompts": [
