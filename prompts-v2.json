@@ -437,6 +437,12 @@
       "name": "ছবি ও ফুটেজ বানানো",
       "parentId": "cepg04cpomxmae9k7",
       "order": 1
+    },
+    {
+      "id": "cjsf6rtasmxmamdrp",
+      "name": "অন্যান্য ছড়া",
+      "parentId": "cjfn8cme5mxlichiq",
+      "order": 1
     }
   ],
   "prompts": [
