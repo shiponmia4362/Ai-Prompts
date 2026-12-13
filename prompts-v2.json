@@ -425,6 +425,12 @@
       "name": "ভিডিও তৈরির কৌশল",
       "parentId": "cw2ocwd3wmxm71pcz",
       "order": 2
+    },
+    {
+      "id": "c3zftccy1mxmafo72",
+      "name": "লিরিক্স ও স্টাইল বানানো",
+      "parentId": "cepg04cpomxmae9k7",
+      "order": 0
     }
   ],
   "prompts": [
