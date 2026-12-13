@@ -443,6 +443,12 @@
       "name": "অন্যান্য ছড়া",
       "parentId": "cjfn8cme5mxlichiq",
       "order": 1
+    },
+    {
+      "id": "c8sspben1mxmamsmt",
+      "name": "বাংলা ছড়া",
+      "parentId": "cjsf6rtasmxmamdrp",
+      "order": 0
     }
   ],
   "prompts": [
