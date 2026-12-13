@@ -34,6 +34,11 @@
       "id": "cdwyjrxsqmxlwf08i",
       "name": "মামার বাড়ি কবিতা",
       "parentId": "cpxtppp1wmxliefje"
+    },
+    {
+      "id": "cjsblr5h4mxlwfe1e",
+      "name": "লিরিক্স",
+      "parentId": "cdwyjrxsqmxlwf08i"
     }
   ],
   "prompts": [],
