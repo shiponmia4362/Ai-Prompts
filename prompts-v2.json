@@ -419,6 +419,12 @@
       "name": "কবিতা",
       "parentId": "cdn9ifd6dmxlxlky1",
       "order": 0
+    },
+    {
+      "id": "cepg04cpomxmae9k7",
+      "name": "ভিডিও তৈরির কৌশল",
+      "parentId": "cw2ocwd3wmxm71pcz",
+      "order": 2
     }
   ],
   "prompts": [
