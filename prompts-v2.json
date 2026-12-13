@@ -69,6 +69,11 @@
       "id": "cash2feh3mxlx20re",
       "name": "স্টাইল",
       "parentId": "cvfzkfelvmxlx1cga"
+    },
+    {
+      "id": "cklkdvnkjmxlx29mx",
+      "name": "প্রম্পট",
+      "parentId": "cvfzkfelvmxlx1cga"
     }
   ],
   "prompts": [
