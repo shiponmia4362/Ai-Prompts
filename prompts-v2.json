@@ -149,6 +149,12 @@
       "name": "প্রথম শ্রেণী",
       "parentId": "cpxtppp1wmxliefje",
       "order": 0
+    },
+    {
+      "id": "cqg18ww0hmxm6v1b7",
+      "name": "দ্বিতীয় শ্রেণী",
+      "parentId": null,
+      "order": 5
     }
   ],
   "prompts": [
