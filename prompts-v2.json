@@ -41,6 +41,14 @@
       "parentId": "cdwyjrxsqmxlwf08i"
     }
   ],
-  "prompts": [],
+  "prompts": [
+    {
+      "id": "cut65li6mmxlwn84w",
+      "title": "Lyrics",
+      "content": "[Verse 1]\nআয় ছেলেরা, আয় মেয়েরা, \nফুল তুলিতে যাই,\nফুলের মালা গলায় দিয়ে \nমামার বাড়ি যাই।\n\n[Verse 2]\nঝড়ের দিনে মামার দেশে \nআম কুড়াতে সুখ \nপাকা জামের শাখায় উঠি \nরঙিন করি মুখ।\n\n[Outro]",
+      "categoryId": "cjsblr5h4mxlwfe1e",
+      "date": 1797170048240
+    }
+  ],
   "lockedCategories": {}
 }
