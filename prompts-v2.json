@@ -245,6 +245,12 @@
       "name": "স্টাইল",
       "parentId": "ckfp1zt2ymxm97oqq",
       "order": 2
+    },
+    {
+      "id": "cy8g662rkmxm98nrl",
+      "name": "প্রম্পট",
+      "parentId": "ckfp1zt2ymxm97oqq",
+      "order": 3
     }
   ],
   "prompts": [
