@@ -179,6 +179,12 @@
       "name": "লিরিক্স",
       "parentId": "cg41n6zg1mxm8v4cc",
       "order": 1
+    },
+    {
+      "id": "c6zx6zvbhmxm8w3rf",
+      "name": "স্টাইল",
+      "parentId": "cg41n6zg1mxm8v4cc",
+      "order": 2
     }
   ],
   "prompts": [
