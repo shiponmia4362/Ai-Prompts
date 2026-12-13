@@ -104,6 +104,11 @@
       "id": "cffmt0dsumxm5ysxx",
       "name": "কবিতা",
       "parentId": "czk4jhwwgmxm5yfri"
+    },
+    {
+      "id": "cw18na6g8mxm5z2zq",
+      "name": "লিরিক্স",
+      "parentId": "czk4jhwwgmxm5yfri"
     }
   ],
   "prompts": [
