@@ -269,6 +269,12 @@
       "name": "লিরিক্স",
       "parentId": "cvspead4fmxm9bp4i",
       "order": 1
+    },
+    {
+      "id": "cyr7jox2kmxm9cftt",
+      "name": "স্টাইল",
+      "parentId": "cvspead4fmxm9bp4i",
+      "order": 2
     }
   ],
   "prompts": [
