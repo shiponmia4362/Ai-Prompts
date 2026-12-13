@@ -401,6 +401,12 @@
       "name": "প্রম্পট",
       "parentId": "ckq7zuqy6mxma1azr",
       "order": 3
+    },
+    {
+      "id": "cp2vgb4n4mxma44js",
+      "name": "কবিতা",
+      "parentId": "cdwyjrxsqmxlwf08i",
+      "order": 3
     }
   ],
   "prompts": [
