@@ -19,6 +19,11 @@
       "id": "czpax6v13mxlw7txf",
       "name": "Mondol Studio Channel",
       "parentId": null
+    },
+    {
+      "id": "c85hnt4i5mxlwc2d7",
+      "name": "Events Of World Channel",
+      "parentId": null
     }
   ],
   "prompts": [],
