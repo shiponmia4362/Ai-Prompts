@@ -371,6 +371,12 @@
       "name": "প্রম্পট",
       "parentId": "ctmgxk3qrmxm9y77c",
       "order": 3
+    },
+    {
+      "id": "ckq7zuqy6mxma1azr",
+      "name": "ট্রেন",
+      "parentId": "c8nbwy32cmxm6qe2r",
+      "order": 5
     }
   ],
   "prompts": [
