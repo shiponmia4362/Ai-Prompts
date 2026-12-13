@@ -275,6 +275,12 @@
       "name": "স্টাইল",
       "parentId": "cvspead4fmxm9bp4i",
       "order": 2
+    },
+    {
+      "id": "c0c8e2pxrmxm9cqkx",
+      "name": "প্রম্পট",
+      "parentId": "cvspead4fmxm9bp4i",
+      "order": 3
     }
   ],
   "prompts": [
