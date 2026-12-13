@@ -191,6 +191,12 @@
       "name": "প্রম্পট",
       "parentId": "cg41n6zg1mxm8v4cc",
       "order": 3
+    },
+    {
+      "id": "c69fyjk4lmxm8zg5u",
+      "name": "কাজের আনন্দ",
+      "parentId": "cqg18ww0hmxm6v1b7",
+      "order": 2
     }
   ],
   "prompts": [
