@@ -69,7 +69,7 @@
     {
       "id": "cvfzkfelvmxlx1cga",
       "name": "ভোর হলো",
-      "parentId": "cpxtppp1wmxliefje",
+      "parentId": "c8nbwy32cmxm6qe2r",
       "order": 1
     },
     {
@@ -94,7 +94,7 @@
       "id": "cdn9ifd6dmxlxlky1",
       "name": "ছুটি",
       "parentId": "cpxtppp1wmxliefje",
-      "order": 2
+      "order": 1
     },
     {
       "id": "cie5mq3ffmxlxlx9c",
@@ -118,7 +118,7 @@
       "id": "czk4jhwwgmxm5yfri",
       "name": "আয় দেখে যা নাচ",
       "parentId": "cpxtppp1wmxliefje",
-      "order": 3
+      "order": 2
     },
     {
       "id": "cffmt0dsumxm5ysxx",
