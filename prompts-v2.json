@@ -99,6 +99,11 @@
       "id": "czk4jhwwgmxm5yfri",
       "name": "আয় দেখে যা নাচ",
       "parentId": "cpxtppp1wmxliefje"
+    },
+    {
+      "id": "cffmt0dsumxm5ysxx",
+      "name": "কবিতা",
+      "parentId": "czk4jhwwgmxm5yfri"
     }
   ],
   "prompts": [
