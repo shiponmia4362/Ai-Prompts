@@ -161,12 +161,6 @@
       "name": "ক্লাসভিত্তিক ছড়া",
       "parentId": "cjfn8cme5mxlichiq",
       "order": 1
-    },
-    {
-      "id": "c2i39fphamxm74r96",
-      "name": "ক্লাসভিত্তিক কবিতা",
-      "parentId": "cjfn8cme5mxlichiq",
-      "order": 3
     }
   ],
   "prompts": [
