@@ -281,6 +281,12 @@
       "name": "প্রম্পট",
       "parentId": "cvspead4fmxm9bp4i",
       "order": 3
+    },
+    {
+      "id": "cmm6568iymxm9fim9",
+      "name": "মুক্তিসেনা",
+      "parentId": "cqg18ww0hmxm6v1b7",
+      "order": 5
     }
   ],
   "prompts": [
