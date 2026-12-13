@@ -39,6 +39,11 @@
       "id": "cjsblr5h4mxlwfe1e",
       "name": "লিরিক্স",
       "parentId": "cdwyjrxsqmxlwf08i"
+    },
+    {
+      "id": "c31tnyf2jmxlwpbl6",
+      "name": "স্টাইল",
+      "parentId": "cdwyjrxsqmxlwf08i"
     }
   ],
   "prompts": [
