@@ -293,6 +293,12 @@
       "name": "কবিতা",
       "parentId": "cmm6568iymxm9fim9",
       "order": 0
+    },
+    {
+      "id": "cdxmefjabmxm9g07t",
+      "name": "লিরিক্স",
+      "parentId": "cmm6568iymxm9fim9",
+      "order": 1
     }
   ],
   "prompts": [
