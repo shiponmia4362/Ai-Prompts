@@ -114,6 +114,11 @@
       "id": "cc12ra39lmxm5zd2m",
       "name": "স্টাইল",
       "parentId": "czk4jhwwgmxm5yfri"
+    },
+    {
+      "id": "cluydkgadmxm5znkl",
+      "name": "প্রম্পট",
+      "parentId": "czk4jhwwgmxm5yfri"
     }
   ],
   "prompts": [
