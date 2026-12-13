@@ -347,6 +347,12 @@
       "name": "ইতল বিতল",
       "parentId": "c8nbwy32cmxm6qe2r",
       "order": 4
+    },
+    {
+      "id": "cirzrbfsxmxm9yf1s",
+      "name": "কবিতা",
+      "parentId": "ctmgxk3qrmxm9y77c",
+      "order": 0
     }
   ],
   "prompts": [
