@@ -9,9 +9,14 @@
       "id": "cpxtppp1wmxliefje",
       "name": "Bangla Rhymes Prompt",
       "parentId": "cjfn8cme5mxlichiq"
+    },
+    {
+      "id": "cy3b0wsh4mxlihqz5",
+      "name": "English Rhymes Prompt",
+      "parentId": "cjfn8cme5mxlichiq"
     }
   ],
   "prompts": [],
-  "lastUpdate": "2026-12-13T07:15:23.308Z",
+  "lastUpdate": "2026-12-13T07:17:58.097Z",
   "version": 8
 }
