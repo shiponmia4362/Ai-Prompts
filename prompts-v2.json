@@ -4,9 +4,14 @@
       "id": "cjfn8cme5mxlichiq",
       "name": "Toontooni World",
       "parentId": null
+    },
+    {
+      "id": "cpxtppp1wmxliefje",
+      "name": "Bangla Rhymes Prompt",
+      "parentId": "cjfn8cme5mxlichiq"
     }
   ],
   "prompts": [],
-  "lastUpdate": "2026-12-13T07:13:52.563Z",
+  "lastUpdate": "2026-12-13T07:15:23.308Z",
   "version": 8
 }
