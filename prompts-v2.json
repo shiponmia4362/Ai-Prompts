@@ -74,6 +74,11 @@
       "id": "cklkdvnkjmxlx29mx",
       "name": "প্রম্পট",
       "parentId": "cvfzkfelvmxlx1cga"
+    },
+    {
+      "id": "cdn9ifd6dmxlxlky1",
+      "name": "ছুটি",
+      "parentId": "cpxtppp1wmxliefje"
     }
   ],
   "prompts": [
