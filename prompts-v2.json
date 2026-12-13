@@ -167,6 +167,12 @@
       "name": "একুশের গান",
       "parentId": "cqg18ww0hmxm6v1b7",
       "order": 1
+    },
+    {
+      "id": "c1kojb7pnmxm8vg7f",
+      "name": "কবিতা",
+      "parentId": "cg41n6zg1mxm8v4cc",
+      "order": 0
     }
   ],
   "prompts": [
