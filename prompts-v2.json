@@ -59,6 +59,11 @@
       "id": "cvfzkfelvmxlx1cga",
       "name": "ভোর হলো",
       "parentId": "cpxtppp1wmxliefje"
+    },
+    {
+      "id": "c0n5bwarhmxlx1snm",
+      "name": "লিরিক্স",
+      "parentId": "cvfzkfelvmxlx1cga"
     }
   ],
   "prompts": [
