@@ -317,6 +317,12 @@
       "name": "আতা গাছে তোতা পাখি",
       "parentId": "c8nbwy32cmxm6qe2r",
       "order": 3
+    },
+    {
+      "id": "clmp66ew1mxm9vzhz",
+      "name": "কবিতা",
+      "parentId": "cb88lp5tkmxm9vppj",
+      "order": 0
     }
   ],
   "prompts": [
