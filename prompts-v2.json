@@ -16,7 +16,14 @@
       "parentId": "cjfn8cme5mxlichiq"
     }
   ],
-  "prompts": [],
-  "lastUpdate": "2026-12-13T07:19:06.698Z",
-  "version": 8
+  "prompts": [
+    {
+      "id": "cbdipgr09mxlrvgrv",
+      "title": "ddd",
+      "content": "ssssssssssssssssssssss",
+      "categoryId": "cpxtppp1wmxliefje",
+      "date": 1797162034603
+    }
+  ],
+  "lockedCategories": {}
 }
