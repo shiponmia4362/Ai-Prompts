@@ -54,6 +54,11 @@
       "id": "csplreuhxmxlwx92j",
       "name": "Cartoon Creative Channel",
       "parentId": null
+    },
+    {
+      "id": "cvfzkfelvmxlx1cga",
+      "name": "ভোর হলো",
+      "parentId": "cpxtppp1wmxliefje"
     }
   ],
   "prompts": [
