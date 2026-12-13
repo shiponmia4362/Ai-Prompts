@@ -287,6 +287,12 @@
       "name": "মুক্তিসেনা",
       "parentId": "cqg18ww0hmxm6v1b7",
       "order": 5
+    },
+    {
+      "id": "cets0d7namxm9frl6",
+      "name": "কবিতা",
+      "parentId": "cmm6568iymxm9fim9",
+      "order": 0
     }
   ],
   "prompts": [
