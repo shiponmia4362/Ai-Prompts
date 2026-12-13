@@ -24,6 +24,11 @@
       "id": "c85hnt4i5mxlwc2d7",
       "name": "Events Of World Channel",
       "parentId": null
+    },
+    {
+      "id": "c7ai5kwm5mxlwdukk",
+      "name": "Talk Of Islam Channel",
+      "parentId": null
     }
   ],
   "prompts": [],
