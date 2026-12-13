@@ -44,6 +44,11 @@
       "id": "c31tnyf2jmxlwpbl6",
       "name": "স্টাইল",
       "parentId": "cdwyjrxsqmxlwf08i"
+    },
+    {
+      "id": "cw4by5wltmxlwpof6",
+      "name": "প্রম্পট",
+      "parentId": "cdwyjrxsqmxlwf08i"
     }
   ],
   "prompts": [
