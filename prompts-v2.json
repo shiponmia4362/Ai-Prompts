@@ -148,13 +148,13 @@
       "id": "c8nbwy32cmxm6qe2r",
       "name": "প্রথম শ্রেণী",
       "parentId": "cpxtppp1wmxliefje",
-      "order": 1
+      "order": 0
     },
     {
       "id": "cqg18ww0hmxm6v1b7",
       "name": "দ্বিতীয় শ্রেণী",
       "parentId": "cpxtppp1wmxliefje",
-      "order": 0
+      "order": 1
     }
   ],
   "prompts": [
