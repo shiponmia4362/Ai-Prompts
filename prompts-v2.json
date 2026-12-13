@@ -341,6 +341,12 @@
       "name": "প্রম্পট",
       "parentId": "cb88lp5tkmxm9vppj",
       "order": 3
+    },
+    {
+      "id": "ctmgxk3qrmxm9y77c",
+      "name": "ইতল বিতল",
+      "parentId": "c8nbwy32cmxm6qe2r",
+      "order": 4
     }
   ],
   "prompts": [
