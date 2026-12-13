@@ -221,6 +221,12 @@
       "name": "প্রম্পট",
       "parentId": "c69fyjk4lmxm8zg5u",
       "order": 3
+    },
+    {
+      "id": "ckfp1zt2ymxm97oqq",
+      "name": "প্রজাপতি",
+      "parentId": "cqg18ww0hmxm6v1b7",
+      "order": 3
     }
   ],
   "prompts": [
