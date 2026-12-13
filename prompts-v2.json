@@ -389,6 +389,12 @@
       "name": "লিরিক্স",
       "parentId": "ckq7zuqy6mxma1azr",
       "order": 1
+    },
+    {
+      "id": "coijp7otemxma23hz",
+      "name": "স্টাইল",
+      "parentId": "ckq7zuqy6mxma1azr",
+      "order": 2
     }
   ],
   "prompts": [
