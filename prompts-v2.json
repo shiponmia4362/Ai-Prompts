@@ -109,6 +109,11 @@
       "id": "cw18na6g8mxm5z2zq",
       "name": "লিরিক্স",
       "parentId": "czk4jhwwgmxm5yfri"
+    },
+    {
+      "id": "cc12ra39lmxm5zd2m",
+      "name": "স্টাইল",
+      "parentId": "czk4jhwwgmxm5yfri"
     }
   ],
   "prompts": [
