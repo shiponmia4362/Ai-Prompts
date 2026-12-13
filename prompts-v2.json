@@ -431,6 +431,12 @@
       "name": "লিরিক্স ও স্টাইল বানানো",
       "parentId": "cepg04cpomxmae9k7",
       "order": 0
+    },
+    {
+      "id": "cwds3tx88mxmag3lp",
+      "name": "ছবি ও ফুটেজ বানানো",
+      "parentId": "cepg04cpomxmae9k7",
+      "order": 1
     }
   ],
   "prompts": [
