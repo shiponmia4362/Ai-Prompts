@@ -84,6 +84,11 @@
       "id": "cie5mq3ffmxlxlx9c",
       "name": "লিরিক্স",
       "parentId": "cdn9ifd6dmxlxlky1"
+    },
+    {
+      "id": "chaa24u88mxlxm4zr",
+      "name": "স্টাইল",
+      "parentId": "cdn9ifd6dmxlxlky1"
     }
   ],
   "prompts": [
