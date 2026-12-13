@@ -14,6 +14,11 @@
       "id": "cy3b0wsh4mxlihqz5",
       "name": "English Rhymes Prompt",
       "parentId": "cjfn8cme5mxlichiq"
+    },
+    {
+      "id": "czpax6v13mxlw7txf",
+      "name": "Mondol Studio Channel",
+      "parentId": null
     }
   ],
   "prompts": [],
