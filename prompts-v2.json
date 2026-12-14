@@ -863,6 +863,12 @@
       "name": "লিচু-চোর",
       "parentId": "czvqyhdkwmxmuxfqy",
       "order": 6
+    },
+    {
+      "id": "c0nf62b6wmxmvgqze",
+      "name": "কবিতা",
+      "parentId": "ca6bz4ozwmxmvgica",
+      "order": 0
     }
   ],
   "prompts": [
