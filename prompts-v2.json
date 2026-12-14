@@ -581,6 +581,12 @@
       "name": "প্রম্পট",
       "parentId": "coi8dc6thmxmrrzw6",
       "order": 3
+    },
+    {
+      "id": "cr63di0gzmxmru9e7",
+      "name": "হাসি",
+      "parentId": "cjibfbgm0mxmrk5v1",
+      "order": 4
     }
   ],
   "prompts": [
