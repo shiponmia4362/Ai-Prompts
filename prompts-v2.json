@@ -953,6 +953,12 @@
       "name": "প্রম্পট",
       "parentId": "c6c9kmdc9mxn57ovr",
       "order": 3
+    },
+    {
+      "id": "ciquzbbi9mxn5906n",
+      "name": "ইচ্ছামতী",
+      "parentId": "czxfh143pmxn56sf2",
+      "order": 1
     }
   ],
   "prompts": [
