@@ -797,6 +797,12 @@
       "name": "প্রম্পট",
       "parentId": "c38lfzymemxmv9o9m",
       "order": 3
+    },
+    {
+      "id": "c3k1vngi1mxmvbsb5",
+      "name": "কাজলা দিদি",
+      "parentId": "czvqyhdkwmxmuxfqy",
+      "order": 4
     }
   ],
   "prompts": [
