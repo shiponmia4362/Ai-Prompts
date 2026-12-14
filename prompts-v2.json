@@ -773,6 +773,12 @@
       "name": "বৃষ্টির ছড়া",
       "parentId": "czvqyhdkwmxmuxfqy",
       "order": 3
+    },
+    {
+      "id": "c0vk8hwhtmxmv9zey",
+      "name": "কবিতা",
+      "parentId": "c38lfzymemxmv9o9m",
+      "order": 0
     }
   ],
   "prompts": [
