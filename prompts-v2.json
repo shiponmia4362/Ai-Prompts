@@ -767,6 +767,12 @@
       "name": "প্রম্পট",
       "parentId": "cql62ef14mxmv6vkj",
       "order": 3
+    },
+    {
+      "id": "c38lfzymemxmv9o9m",
+      "name": "বৃষ্টির ছড়া",
+      "parentId": "czvqyhdkwmxmuxfqy",
+      "order": 3
     }
   ],
   "prompts": [
