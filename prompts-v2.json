@@ -833,6 +833,12 @@
       "name": "প্রিয় স্বাধীনতা",
       "parentId": "czvqyhdkwmxmuxfqy",
       "order": 5
+    },
+    {
+      "id": "cjgyyc9drmxmvetuq",
+      "name": "কবিতা",
+      "parentId": "cnts5c3wnmxmvek2a",
+      "order": 0
     }
   ],
   "prompts": [
