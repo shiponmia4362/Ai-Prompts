@@ -683,6 +683,12 @@
       "name": "কেমন বড়াই",
       "parentId": "czvqyhdkwmxmuxfqy",
       "order": 0
+    },
+    {
+      "id": "c7ifiu0rnmxmv0v1e",
+      "name": "কবিতা",
+      "parentId": "cbbeyze8zmxmv0aoq",
+      "order": 0
     }
   ],
   "prompts": [
