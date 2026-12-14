@@ -569,6 +569,12 @@
       "name": "স্টাইল",
       "parentId": "coi8dc6thmxmrrzw6",
       "order": 1
+    },
+    {
+      "id": "czlrv055kmxmrss31",
+      "name": "লিরিক্স",
+      "parentId": "coi8dc6thmxmrrzw6",
+      "order": 2
     }
   ],
   "prompts": [
