@@ -551,6 +551,12 @@
       "name": "প্রম্পট",
       "parentId": "cc38l8z61mxmrq1rb",
       "order": 3
+    },
+    {
+      "id": "coi8dc6thmxmrrzw6",
+      "name": "আজিকার শিশু",
+      "parentId": "cjibfbgm0mxmrk5v1",
+      "order": 3
     }
   ],
   "prompts": [
