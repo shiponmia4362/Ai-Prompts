@@ -1013,6 +1013,12 @@
       "name": "প্রম্পট",
       "parentId": "ctbivcj6gmxn5aban",
       "order": 3
+    },
+    {
+      "id": "c3pqw9ys5mxn5bl11",
+      "name": "পাখির মতো",
+      "parentId": "czxfh143pmxn56sf2",
+      "order": 3
     }
   ],
   "prompts": [
