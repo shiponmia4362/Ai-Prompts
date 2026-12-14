@@ -647,6 +647,12 @@
       "name": "আমি হব",
       "parentId": "cjibfbgm0mxmrk5v1",
       "order": 6
+    },
+    {
+      "id": "ckdg4v6ifmxmryv0m",
+      "name": "কবিতা",
+      "parentId": "cqt926u1dmxmryfzj",
+      "order": 0
     }
   ],
   "prompts": [
