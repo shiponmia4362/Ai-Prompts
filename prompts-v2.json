@@ -989,6 +989,12 @@
       "name": "সংকল্প",
       "parentId": "czxfh143pmxn56sf2",
       "order": 2
+    },
+    {
+      "id": "c6tzxinkvmxn5ajda",
+      "name": "কবিতা",
+      "parentId": "ctbivcj6gmxn5aban",
+      "order": 0
     }
   ],
   "prompts": [
