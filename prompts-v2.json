@@ -575,6 +575,12 @@
       "name": "লিরিক্স",
       "parentId": "coi8dc6thmxmrrzw6",
       "order": 2
+    },
+    {
+      "id": "c8e9t6x3qmxmrszdh",
+      "name": "প্রম্পট",
+      "parentId": "coi8dc6thmxmrrzw6",
+      "order": 3
     }
   ],
   "prompts": [
