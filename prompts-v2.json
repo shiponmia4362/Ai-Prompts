@@ -1133,6 +1133,12 @@
       "name": "প্রম্পট",
       "parentId": "cg5snu5y4mxn5fexq",
       "order": 3
+    },
+    {
+      "id": "cpsbd0ghgmxn5gq4n",
+      "name": "দূরের পাল্লা",
+      "parentId": "czxfh143pmxn56sf2",
+      "order": 7
     }
   ],
   "prompts": [
