@@ -1103,6 +1103,12 @@
       "name": "প্রম্পট",
       "parentId": "ckahfula6mxn5e0vz",
       "order": 3
+    },
+    {
+      "id": "cg5snu5y4mxn5fexq",
+      "name": "ঠিক আছে",
+      "parentId": "czxfh143pmxn56sf2",
+      "order": 6
     }
   ],
   "prompts": [
