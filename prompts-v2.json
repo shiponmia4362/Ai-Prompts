@@ -857,6 +857,12 @@
       "name": "প্রম্পট",
       "parentId": "cnts5c3wnmxmvek2a",
       "order": 3
+    },
+    {
+      "id": "ca6bz4ozwmxmvgica",
+      "name": "লিচু-চোর",
+      "parentId": "czvqyhdkwmxmuxfqy",
+      "order": 6
     }
   ],
   "prompts": [
