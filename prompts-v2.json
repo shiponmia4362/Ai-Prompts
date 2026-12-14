@@ -701,6 +701,12 @@
       "name": "স্টাইল",
       "parentId": "cbbeyze8zmxmv0aoq",
       "order": 2
+    },
+    {
+      "id": "c7xo0m2ehmxmv1gru",
+      "name": "প্রম্পট",
+      "parentId": "cbbeyze8zmxmv0aoq",
+      "order": 3
     }
   ],
   "prompts": [
