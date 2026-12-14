@@ -467,6 +467,12 @@
       "name": "আদর্শ ছেলে",
       "parentId": "cjibfbgm0mxmrk5v1",
       "order": 0
+    },
+    {
+      "id": "c6tp7su2tmxmrlj72",
+      "name": "কবিতা",
+      "parentId": "c55adflyjmxmrlahy",
+      "order": 0
     }
   ],
   "prompts": [
