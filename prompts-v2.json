@@ -743,6 +743,12 @@
       "name": "একুশের কবিতা",
       "parentId": "czvqyhdkwmxmuxfqy",
       "order": 2
+    },
+    {
+      "id": "cgls1h2e8mxmv79uy",
+      "name": "কবিতা",
+      "parentId": "cql62ef14mxmv6vkj",
+      "order": 0
     }
   ],
   "prompts": [
