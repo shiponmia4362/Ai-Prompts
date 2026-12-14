@@ -785,6 +785,12 @@
       "name": "লিরিক্স",
       "parentId": "c38lfzymemxmv9o9m",
       "order": 1
+    },
+    {
+      "id": "c2aqsw5g3mxmvafk1",
+      "name": "স্টাইল",
+      "parentId": "c38lfzymemxmv9o9m",
+      "order": 2
     }
   ],
   "prompts": [
