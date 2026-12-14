@@ -491,6 +491,12 @@
       "name": "প্রম্পট",
       "parentId": "c55adflyjmxmrlahy",
       "order": 3
+    },
+    {
+      "id": "cfiwv4mkzmxmrnf71",
+      "name": "তালগাছ",
+      "parentId": "cjibfbgm0mxmrk5v1",
+      "order": 1
     }
   ],
   "prompts": [
