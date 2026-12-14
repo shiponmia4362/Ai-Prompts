@@ -893,6 +893,12 @@
       "name": "ভয় পেয়ো না",
       "parentId": "czvqyhdkwmxmuxfqy",
       "order": 7
+    },
+    {
+      "id": "cs1kdejv7mxmvir3f",
+      "name": "কবিতা",
+      "parentId": "chzinrrugmxmviitv",
+      "order": 0
     }
   ],
   "prompts": [
