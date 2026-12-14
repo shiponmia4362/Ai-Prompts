@@ -521,6 +521,12 @@
       "name": "প্রম্পট",
       "parentId": "cfiwv4mkzmxmrnf71",
       "order": 3
+    },
+    {
+      "id": "cc38l8z61mxmrq1rb",
+      "name": "আমার পণ",
+      "parentId": "cjibfbgm0mxmrk5v1",
+      "order": 2
     }
   ],
   "prompts": [
