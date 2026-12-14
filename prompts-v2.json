@@ -983,6 +983,12 @@
       "name": "প্রম্পট",
       "parentId": "ciquzbbi9mxn5906n",
       "order": 3
+    },
+    {
+      "id": "ctbivcj6gmxn5aban",
+      "name": "সংকল্প",
+      "parentId": "czxfh143pmxn56sf2",
+      "order": 2
     }
   ],
   "prompts": [
