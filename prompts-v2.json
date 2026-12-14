@@ -1079,6 +1079,12 @@
       "name": "সাইক্লোন",
       "parentId": "czxfh143pmxn56sf2",
       "order": 5
+    },
+    {
+      "id": "c92nefspumxn5e9jz",
+      "name": "কবিতা",
+      "parentId": "ckahfula6mxn5e0vz",
+      "order": 0
     }
   ],
   "prompts": [
