@@ -557,6 +557,12 @@
       "name": "আজিকার শিশু",
       "parentId": "cjibfbgm0mxmrk5v1",
       "order": 3
+    },
+    {
+      "id": "cd5mfpufvmxmrs9wt",
+      "name": "কবিতা",
+      "parentId": "coi8dc6thmxmrrzw6",
+      "order": 0
     }
   ],
   "prompts": [
