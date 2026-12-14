@@ -527,6 +527,12 @@
       "name": "আমার পণ",
       "parentId": "cjibfbgm0mxmrk5v1",
       "order": 2
+    },
+    {
+      "id": "c5tp6crj3mxmrqaxh",
+      "name": "কবিতা",
+      "parentId": "cc38l8z61mxmrq1rb",
+      "order": 0
     }
   ],
   "prompts": [
