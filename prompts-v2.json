@@ -911,6 +911,12 @@
       "name": "স্টাইল",
       "parentId": "chzinrrugmxmviitv",
       "order": 2
+    },
+    {
+      "id": "ct513t12omxmvjcqa",
+      "name": "প্রম্পট",
+      "parentId": "chzinrrugmxmviitv",
+      "order": 3
     }
   ],
   "prompts": [
