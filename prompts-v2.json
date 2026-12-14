@@ -737,6 +737,12 @@
       "name": "প্রম্পট",
       "parentId": "c5topsc0mmxmv2s3m",
       "order": 3
+    },
+    {
+      "id": "cql62ef14mxmv6vkj",
+      "name": "একুশের কবিতা",
+      "parentId": "czvqyhdkwmxmuxfqy",
+      "order": 2
     }
   ],
   "prompts": [
