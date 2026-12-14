@@ -617,6 +617,12 @@
       "name": "আমাদের গ্রাম",
       "parentId": "cjibfbgm0mxmrk5v1",
       "order": 5
+    },
+    {
+      "id": "cj46iw3z9mxmrwlku",
+      "name": "কবিতা",
+      "parentId": "cr5qy0270mxmrwddy",
+      "order": 0
     }
   ],
   "prompts": [
