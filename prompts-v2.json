@@ -1043,6 +1043,12 @@
       "name": "প্রম্পট",
       "parentId": "c3pqw9ys5mxn5bl11",
       "order": 3
+    },
+    {
+      "id": "cvjcupzbamxn5cr8m",
+      "name": "রাখাল ছেলে",
+      "parentId": "czxfh143pmxn56sf2",
+      "order": 4
     }
   ],
   "prompts": [
