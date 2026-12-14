@@ -461,6 +461,12 @@
       "name": "তৃতীয় শ্রেণী",
       "parentId": "cpxtppp1wmxliefje",
       "order": 2
+    },
+    {
+      "id": "c55adflyjmxmrlahy",
+      "name": "আদর্শ ছেলে",
+      "parentId": "cjibfbgm0mxmrk5v1",
+      "order": 0
     }
   ],
   "prompts": [
