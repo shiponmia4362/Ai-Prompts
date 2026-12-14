@@ -587,6 +587,12 @@
       "name": "হাসি",
       "parentId": "cjibfbgm0mxmrk5v1",
       "order": 4
+    },
+    {
+      "id": "chkbrmkwimxmruhqe",
+      "name": "কবিতা",
+      "parentId": "cr63di0gzmxmru9e7",
+      "order": 0
     }
   ],
   "prompts": [
