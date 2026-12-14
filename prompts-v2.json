@@ -971,6 +971,12 @@
       "name": "লিরিক্স",
       "parentId": "ciquzbbi9mxn5906n",
       "order": 1
+    },
+    {
+      "id": "cy8ee3j7gmxn59ncf",
+      "name": "স্টাইল",
+      "parentId": "ciquzbbi9mxn5906n",
+      "order": 2
     }
   ],
   "prompts": [
