@@ -791,6 +791,12 @@
       "name": "স্টাইল",
       "parentId": "c38lfzymemxmv9o9m",
       "order": 2
+    },
+    {
+      "id": "cjttsnax1mxmvamyj",
+      "name": "প্রম্পট",
+      "parentId": "c38lfzymemxmv9o9m",
+      "order": 3
     }
   ],
   "prompts": [
