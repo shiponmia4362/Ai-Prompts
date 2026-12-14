@@ -851,6 +851,12 @@
       "name": "স্টাইল",
       "parentId": "cnts5c3wnmxmvek2a",
       "order": 2
+    },
+    {
+      "id": "cpaoj0pd4mxmvfeei",
+      "name": "প্রম্পট",
+      "parentId": "cnts5c3wnmxmvek2a",
+      "order": 3
     }
   ],
   "prompts": [
