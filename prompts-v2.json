@@ -1139,6 +1139,12 @@
       "name": "দূরের পাল্লা",
       "parentId": "czxfh143pmxn56sf2",
       "order": 7
+    },
+    {
+      "id": "comvwi0tnmxn5gyhi",
+      "name": "কবিতা",
+      "parentId": "cpsbd0ghgmxn5gq4n",
+      "order": 0
     }
   ],
   "prompts": [
