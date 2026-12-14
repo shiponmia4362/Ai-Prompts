@@ -1073,6 +1073,12 @@
       "name": "প্রম্পট",
       "parentId": "cvjcupzbamxn5cr8m",
       "order": 3
+    },
+    {
+      "id": "ckahfula6mxn5e0vz",
+      "name": "সাইক্লোন",
+      "parentId": "czxfh143pmxn56sf2",
+      "order": 5
     }
   ],
   "prompts": [
