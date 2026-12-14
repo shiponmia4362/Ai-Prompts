@@ -959,6 +959,12 @@
       "name": "ইচ্ছামতী",
       "parentId": "czxfh143pmxn56sf2",
       "order": 1
+    },
+    {
+      "id": "c3p4b503umxn597la",
+      "name": "কবিতা",
+      "parentId": "ciquzbbi9mxn5906n",
+      "order": 0
     }
   ],
   "prompts": [
