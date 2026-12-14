@@ -923,6 +923,12 @@
       "name": "পঞ্চম শ্রেণী",
       "parentId": "cpxtppp1wmxliefje",
       "order": 4
+    },
+    {
+      "id": "c6c9kmdc9mxn57ovr",
+      "name": "শিক্ষাগুরুর মর্যাদা",
+      "parentId": "czxfh143pmxn56sf2",
+      "order": 0
     }
   ],
   "prompts": [
