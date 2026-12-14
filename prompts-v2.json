@@ -611,6 +611,12 @@
       "name": "প্রম্পট",
       "parentId": "cr63di0gzmxmru9e7",
       "order": 3
+    },
+    {
+      "id": "cr5qy0270mxmrwddy",
+      "name": "আমাদের গ্রাম",
+      "parentId": "cjibfbgm0mxmrk5v1",
+      "order": 5
     }
   ],
   "prompts": [
