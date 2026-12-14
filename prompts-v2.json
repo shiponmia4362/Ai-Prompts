@@ -905,6 +905,12 @@
       "name": "লিরিক্স",
       "parentId": "chzinrrugmxmviitv",
       "order": 1
+    },
+    {
+      "id": "cc9a4idgfmxmvj5w2",
+      "name": "স্টাইল",
+      "parentId": "chzinrrugmxmviitv",
+      "order": 2
     }
   ],
   "prompts": [
