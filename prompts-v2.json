@@ -929,6 +929,12 @@
       "name": "শিক্ষাগুরুর মর্যাদা",
       "parentId": "czxfh143pmxn56sf2",
       "order": 0
+    },
+    {
+      "id": "c42tb1e4bmxn57xna",
+      "name": "কবিতা",
+      "parentId": "c6c9kmdc9mxn57ovr",
+      "order": 0
     }
   ],
   "prompts": [
