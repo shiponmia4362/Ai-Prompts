@@ -965,6 +965,12 @@
       "name": "কবিতা",
       "parentId": "ciquzbbi9mxn5906n",
       "order": 0
+    },
+    {
+      "id": "cc8eombgumxn59f1a",
+      "name": "লিরিক্স",
+      "parentId": "ciquzbbi9mxn5906n",
+      "order": 1
     }
   ],
   "prompts": [
