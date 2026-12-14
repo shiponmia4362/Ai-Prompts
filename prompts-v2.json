@@ -899,6 +899,12 @@
       "name": "কবিতা",
       "parentId": "chzinrrugmxmviitv",
       "order": 0
+    },
+    {
+      "id": "cnifrvxqcmxmviz0q",
+      "name": "লিরিক্স",
+      "parentId": "chzinrrugmxmviitv",
+      "order": 1
     }
   ],
   "prompts": [
