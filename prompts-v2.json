@@ -605,6 +605,12 @@
       "name": "স্টাইল",
       "parentId": "cr63di0gzmxmru9e7",
       "order": 2
+    },
+    {
+      "id": "csfah2hz4mxmrv6nj",
+      "name": "প্রম্পট",
+      "parentId": "cr63di0gzmxmru9e7",
+      "order": 3
     }
   ],
   "prompts": [
