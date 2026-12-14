@@ -1019,6 +1019,12 @@
       "name": "পাখির মতো",
       "parentId": "czxfh143pmxn56sf2",
       "order": 3
+    },
+    {
+      "id": "cqjzx8qrrmxn5btdz",
+      "name": "কবিতা",
+      "parentId": "c3pqw9ys5mxn5bl11",
+      "order": 0
     }
   ],
   "prompts": [
