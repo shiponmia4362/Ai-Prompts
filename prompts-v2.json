@@ -641,6 +641,12 @@
       "name": "প্রম্পট",
       "parentId": "cr5qy0270mxmrwddy",
       "order": 3
+    },
+    {
+      "id": "cqt926u1dmxmryfzj",
+      "name": "আমি হব",
+      "parentId": "cjibfbgm0mxmrk5v1",
+      "order": 6
     }
   ],
   "prompts": [
