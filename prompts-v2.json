@@ -1085,6 +1085,12 @@
       "name": "কবিতা",
       "parentId": "ckahfula6mxn5e0vz",
       "order": 0
+    },
+    {
+      "id": "caekmrpcumxn5ej33",
+      "name": "লিরিক্স",
+      "parentId": "ckahfula6mxn5e0vz",
+      "order": 1
     }
   ],
   "prompts": [
