@@ -497,6 +497,12 @@
       "name": "তালগাছ",
       "parentId": "cjibfbgm0mxmrk5v1",
       "order": 1
+    },
+    {
+      "id": "cc32cbsljmxmrnnra",
+      "name": "কবিতা",
+      "parentId": "cfiwv4mkzmxmrnf71",
+      "order": 0
     }
   ],
   "prompts": [
