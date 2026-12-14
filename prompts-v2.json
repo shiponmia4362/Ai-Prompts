@@ -503,6 +503,12 @@
       "name": "কবিতা",
       "parentId": "cfiwv4mkzmxmrnf71",
       "order": 0
+    },
+    {
+      "id": "c5l159dzomxmrnx85",
+      "name": "লিরিক্স",
+      "parentId": "cfiwv4mkzmxmrnf71",
+      "order": 1
     }
   ],
   "prompts": [
