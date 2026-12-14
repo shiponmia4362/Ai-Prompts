@@ -827,6 +827,12 @@
       "name": "প্রম্পট",
       "parentId": "c3k1vngi1mxmvbsb5",
       "order": 3
+    },
+    {
+      "id": "cnts5c3wnmxmvek2a",
+      "name": "প্রিয় স্বাধীনতা",
+      "parentId": "czvqyhdkwmxmuxfqy",
+      "order": 5
     }
   ],
   "prompts": [
