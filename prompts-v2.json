@@ -442,7 +442,7 @@
       "id": "cjsf6rtasmxmamdrp",
       "name": "অন্যান্য ছড়া",
       "parentId": "cjfn8cme5mxlichiq",
-      "order": 1
+      "order": 2
     },
     {
       "id": "c8sspben1mxmamsmt",
@@ -1168,7 +1168,7 @@
       "id": "civuinkftmxtaov5t",
       "name": "গল্পসমগ্র",
       "parentId": "cjfn8cme5mxlichiq",
-      "order": 2
+      "order": 1
     }
   ],
   "prompts": [
