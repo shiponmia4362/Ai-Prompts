@@ -1163,6 +1163,12 @@
       "name": "প্রম্পট",
       "parentId": "cpsbd0ghgmxn5gq4n",
       "order": 3
+    },
+    {
+      "id": "civuinkftmxtaov5t",
+      "name": "গল্পসমগ্র",
+      "parentId": "cjfn8cme5mxlichiq",
+      "order": 2
     }
   ],
   "prompts": [
