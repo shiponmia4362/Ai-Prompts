@@ -1169,6 +1169,12 @@
       "name": "গল্পসমগ্র",
       "parentId": "cjfn8cme5mxlichiq",
       "order": 1
+    },
+    {
+      "id": "cg9czo19mmxtbs6lg",
+      "name": "১। অদ্ভদ প্রাণীদের জাদুর রাজ্য",
+      "parentId": "civuinkftmxtaov5t",
+      "order": 0
     }
   ],
   "prompts": [
