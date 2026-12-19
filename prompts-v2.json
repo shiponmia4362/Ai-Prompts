@@ -442,7 +442,7 @@
       "id": "cjsf6rtasmxmamdrp",
       "name": "অন্যান্য ছড়া",
       "parentId": "cjfn8cme5mxlichiq",
-      "order": 2
+      "order": 3
     },
     {
       "id": "c8sspben1mxmamsmt",
@@ -1185,8 +1185,8 @@
     {
       "id": "cl5ulm1dvmxukni74",
       "name": "চাঁদখেকো যান্ত্রিক তিমি",
-      "parentId": null,
-      "order": 5
+      "parentId": "cjfn8cme5mxlichiq",
+      "order": 2
     }
   ],
   "prompts": [
