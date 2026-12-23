@@ -343,6 +343,14 @@
       "subcategory": "Black & White Birds",
       "content": "PROMPT: WALKING POSE\nCreate a premium, highly realistic monochrome vector icon of a ”Bird's Name” in a natural walking pose.\n\nPOSE & ANATOMY:\nShow the complete bird in a clear side profile, naturally walking forward. One leg should be slightly raised and extended forward while the other leg supports the body. Maintain realistic body proportions, long slender curved bill, natural neck position, wings, tail, and anatomically accurate legs and feet.\n\nBLACK & WHITE DESIGN:\nRender the entire bird exclusively in pure black (#000000) and clean white (#FFFFFF). Use elegant black outlines, carefully balanced white feather details, realistic monochrome shading, and premium vector-style line art. Preserve the natural species-specific feather patterns using only black and white. Absolutely no colored elements.\n\nANATOMICAL ACCURACY:\nReproduce the correct number, arrangement, length, and orientation of toes and claws according to the species' real anatomy. Every visible toe and claw must be distinct, properly connected, and naturally positioned. Do not omit, duplicate, merge, or deform any anatomical part.\n\nCOMPOSITION & OUTPUT:\n- Full bird completely visible, without cropping.\n- Centered composition.\n- Premium realistic SVG-logo-inspired vector appearance.\n- PNG format.\n- Exact resolution: 2500 × 2500 pixels.\n- Completely removed background with genuine transparent alpha channel.\n- The bird itself must contain no transparent areas.\n- Clean, sharp, professional edges.\n\nNEGATIVE PROMPT:\nColorful feathers, colored body parts, brown, blue, green, yellow, red, grey background, background scenery, grass, ground, shadows, gradients, textures, 3D rendering, cartoon style, incomplete anatomy, missing toes, extra toes, duplicated claws, merged feet, twisted legs, deformed beak, incorrect body proportions, cropped bird, blurry edges, watermark, text, border, white background, fake transparency, checkerboard background.",
       "date": 1798049088124
+    },
+    {
+      "id": "1798049215420p8bbw",
+      "title": "Title & Keywords",
+      "category": "Birds",
+      "subcategory": "Title & Keywords",
+      "content": "Create a professional, SEO-friendly title and 50 keywords for Adobe Stock, based on a specific bird. The details and requirements are as follows:\nThis will be created as a \"Vector Pack.\"\nBird Name: ‘Bird's Name’\nPoses: Walking, flying, standing, foraging/hunting, feeding chicks, perching on a branch; also, a scene featuring a male and female bird perched side-by-side on a branch, displaying affection toward each other.\nStyles: Realistic colorful, black and white, and silhouette vectors.\nNote: Since this prompt will be used for various bird species, please ensure that a unique title and a distinct set of 50 SEO-friendly keywords are provided for each individual bird.",
+      "date": 1798049215420
     }
   ],
   "categoryTree": [
@@ -378,6 +386,6 @@
   "lockedSubcategories": {
     "Birds::Colorful Birds": "h_wcoy_4"
   },
-  "lastUpdate": "2026-12-23T18:05:55.855Z",
+  "lastUpdate": "2026-12-23T18:06:55.421Z",
   "version": 6
 }
