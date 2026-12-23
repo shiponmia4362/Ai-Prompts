@@ -179,14 +179,6 @@
   ],
   "categoryTree": [
     {
-      "name": "Animals",
-      "subs": [
-        {
-          "name": "সাধারণ"
-        }
-      ]
-    },
-    {
       "name": "Birds",
       "subs": [
         {
@@ -199,10 +191,18 @@
           "name": "Silhouette Birds"
         }
       ]
+    },
+    {
+      "name": "Animals",
+      "subs": [
+        {
+          "name": "সাধারণ"
+        }
+      ]
     }
   ],
   "lockedCategories": {},
   "lockedSubcategories": {},
-  "lastUpdate": "2026-12-23T03:34:43.407Z",
+  "lastUpdate": "2026-12-23T03:34:54.648Z",
   "version": 6
 }
