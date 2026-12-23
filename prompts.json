@@ -311,6 +311,14 @@
       "subcategory": "Black & White Birds",
       "content": "PROMPT: STANDING POSE\nCreate a premium, highly realistic monochrome vector icon of a ”Bird's Name” standing in a natural resting position.\n\nPOSE & ANATOMY:\nShow the complete bird standing upright in a clear side profile. Both legs should support the body naturally, with the feet resting in a realistic position. The head, long slender curved bill, neck, body, folded wings, and tail must have accurate species-specific proportions.\n\nBLACK & WHITE DESIGN:\nUse exclusively pure black (#000000) and clean white (#FFFFFF) throughout the bird. Create bold black outlines, elegant monochrome line art, realistic feather details, white feather separations, and clean premium vector-style shading. Preserve the bird's natural plumage patterns using only black and white.\n\nANATOMICAL ACCURACY:\nShow the correct number and arrangement of toes and claws on both feet. Every visible toe must be clearly distinguishable and naturally connected to the foot. Maintain accurate leg joints, bill shape, wing structure, and tail feathers.\n\nCOMPOSITION & OUTPUT:\n- Full bird visible from bill to feet.\n- Natural standing posture.\n- Centered composition.\n- PNG format, exactly 2500 × 2500 pixels.\n- Premium realistic SVG-logo-inspired vector icon.\n- Genuine transparent alpha-channel background.\n- No transparency within the bird.\n- High-definition, crisp vector-style outlines.\n\nNEGATIVE PROMPT:\nColored feathers, colored body parts, brown, blue, green, yellow, red, grey background, scenery, grass, ground, shadows, gradients, textures, 3D rendering, cartoon style, unnatural posture, incorrect anatomy, missing toes, extra toes, missing claws, extra claws, merged feet, twisted legs, deformed bill, incomplete wings, cropped bird, blurry outlines, text, watermark, border, white background, fake transparency, checkerboard background.",
       "date": 1798048703300
+    },
+    {
+      "id": "17980487932440rmt7",
+      "title": "৪। বাচ্চাকে খাবার খাওয়াচ্ছে এমন স্টাইল",
+      "category": "Birds",
+      "subcategory": "Black & White Birds",
+      "content": "PROMPT: FEEDING ITS CHICK\nCreate a premium, highly realistic monochrome vector icon showing an adult ”Bird's Name” feeding its baby chick.\n\nPOSE & ACTION:\nShow one complete adult Slender-billed Curlew and exactly one small chick of the same species. The adult bird should gently lower its bill toward the chick's beak, naturally demonstrating a feeding interaction. The chick should look visibly smaller, with age-appropriate proportions and a natural posture. Their interaction must look realistic and recognizable.\n\nBLACK & WHITE DESIGN:\nBoth birds must be rendered exclusively in pure black (#000000) and clean white (#FFFFFF). Use elegant black outlines, detailed monochrome feather patterns, realistic white feather highlights, and premium vector-style line art. No colored body parts or markings.\n\nANATOMICAL ACCURACY:\nThe adult must have anatomically correct legs, toes, claws, wings, tail, neck, and slender bill. The chick must also have a complete, believable body structure and species-appropriate proportions. Do not add extra birds or duplicate body parts.\n\nCOMPOSITION & OUTPUT:\n- Exactly two birds: one adult and one chick.\n- Both birds completely visible.\n- Natural feeding interaction.\n- A simple nest may be included only if appropriate, rendered in black and white.\n- PNG format, exactly 2500 × 2500 pixels.\n- Premium realistic SVG-logo-inspired vector appearance.\n- Genuine transparent alpha-channel background.\n- No transparent areas within either bird.\n- Clean, sharp, professional outlines.\n\nNEGATIVE PROMPT:\nMore than two birds, extra chicks, colorful feathers, colored body parts, brown, blue, green, yellow, red, grey background, scenery, shadows, gradients, textures, 3D rendering, cartoon style, unnatural feeding interaction, deformed chick, incomplete adult bird, missing legs, extra legs, incorrect toes, missing claws, duplicated body parts, merged beaks, cropped birds, blurry edges, text, watermark, border, white background, fake transparency, checkerboard background.",
+      "date": 1798048793244
     }
   ],
   "categoryTree": [
@@ -343,6 +351,6 @@
   "lockedSubcategories": {
     "Birds::Colorful Birds": "h_wcoy_4"
   },
-  "lastUpdate": "2026-12-23T17:58:23.301Z",
+  "lastUpdate": "2026-12-23T17:59:53.245Z",
   "version": 6
 }
