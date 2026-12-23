@@ -327,6 +327,14 @@
       "subcategory": "Black & White Birds",
       "content": "PROMPT: FINDING FOOD & CATCHING PREY\nCreate a premium, highly realistic monochrome vector icon of a ”Bird's Name” searching for and picking up food.\n\nPOSE & ACTION:\nShow the complete bird in a natural feeding posture, standing with its body slightly inclined forward and its long slender curved bill lowered toward a small food item. The bill should be positioned as if carefully probing or picking up food from the ground. Keep the action realistic and consistent with the species' natural feeding behavior.\n\nBLACK & WHITE DESIGN:\nRender the entire bird exclusively in pure black (#000000) and clean white (#FFFFFF). Use elegant bold black outlines, realistic monochrome feather details, clean white feather highlights, and premium vector-style line art. The food item, if visible, must also use only black and white.\n\nANATOMICAL ACCURACY:\nMaintain the correct species-specific bill shape, neck, body, wings, tail, legs, feet, toes, and claws. Both legs and all visible toes must be anatomically correct, clearly separated, and naturally positioned.\n\nCOMPOSITION & OUTPUT:\n- Complete bird fully visible.\n- Natural feeding action clearly recognizable.\n- Only the bird and a small food item may be visible.\n- No unnecessary environmental elements.\n- PNG format, exactly 2500 × 2500 pixels.\n- Premium realistic SVG-logo-inspired vector icon.\n- Genuine transparent alpha-channel background.\n- No transparent areas inside the bird or food item.\n- Crisp, clean edges.\n\nNEGATIVE PROMPT:\nColorful bird, colored feathers, colored food, brown, blue, green, yellow, red, grey background, scenery, grass, soil, landscape, shadows, gradients, textures, 3D rendering, cartoon style, unnatural feeding posture, incorrect bill shape, deformed neck, missing legs, extra legs, missing toes, extra toes, duplicated claws, merged feet, incomplete body, cropped bird, blurry outlines, text, watermark, border, white background, fake transparency, checkerboard background.",
       "date": 1798048890515
+    },
+    {
+      "id": "1798048987805kzamo",
+      "title": "২। পাখি উড়ছে এমন স্টাইল",
+      "category": "Birds",
+      "subcategory": "Black & White Birds",
+      "content": "PROMPT: FLYING POSE\nCreate a premium, highly realistic monochrome vector icon of a ”Bird's Name” flying naturally through the air.\n\nPOSE & ANATOMY:\nShow the complete bird in a realistic side-view flying pose. Both wings must be fully extended in a natural flight position, displaying clearly defined primary and secondary feathers. The long slender bill should extend naturally forward, the neck and body should maintain realistic proportions, and the legs should be positioned naturally according to the bird's flight posture.\n\nBLACK & WHITE DESIGN:\nThe entire bird must be rendered exclusively in pure black (#000000) and clean white (#FFFFFF). Use bold black outlines, elegant monochrome line art, detailed white feather separations, and realistic black-and-white plumage patterns. No other colors are allowed.\n\nANATOMICAL ACCURACY:\nAccurately reproduce the species-specific wing structure, feather arrangement, tail, bill, legs, toes, and claws. Both wings must be complete and anatomically connected to the body. All visible feathers must have clean, realistic separation.\n\nCOMPOSITION & OUTPUT:\n- Entire bird visible from bill to tail and wingtip to wingtip.\n- Both wings fully inside the canvas.\n- Centered composition with sufficient empty space around the bird.\n- Premium realistic SVG-logo-inspired vector appearance.\n- PNG format, exactly 2500 × 2500 pixels.\n- Genuine transparent alpha-channel background.\n- No transparent areas within the bird.\n- Sharp, clean vector-style edges.\n\nNEGATIVE PROMPT:\nColorful feathers, colored body parts, brown, blue, green, yellow, red, grey background, sky, clouds, scenery, shadows, gradients, textures, 3D rendering, cartoon appearance, partially folded wings, incomplete wings, missing feathers, duplicated feathers, extra wings, deformed wings, incorrect feather anatomy, missing legs, extra toes, missing claws, malformed beak, cropped wingtips, cropped bird, blurry outlines, text, watermark, border, white background, fake transparency, checkerboard background.",
+      "date": 1798048987805
     }
   ],
   "categoryTree": [
@@ -359,6 +367,6 @@
   "lockedSubcategories": {
     "Birds::Colorful Birds": "h_wcoy_4"
   },
-  "lastUpdate": "2026-12-23T18:01:30.517Z",
+  "lastUpdate": "2026-12-23T18:03:07.807Z",
   "version": 6
 }
