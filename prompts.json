@@ -303,6 +303,14 @@
       "subcategory": "Black & White Birds",
       "content": "PROMPT: STANDING ON A TWIG\nCreate a premium, highly realistic monochrome vector icon of a ”Bird's Name” naturally perched on a single slender twig.\n\nPOSE & ANATOMY:\nShow the complete bird in a natural side-view perching position. The bird should stand securely on one slender horizontal twig, with both feet gripping the twig naturally. Its body, neck, head, long slender curved bill, folded wings, and tail must maintain accurate species-specific proportions.\n\nBLACK & WHITE DESIGN:\nThe bird and twig must use exclusively pure black (#000000) and clean white (#FFFFFF). Use bold black outlines, elegant monochrome line art, realistic feather details, white feather highlights, and a premium vector-logo appearance. The twig must also be rendered in black and white without any color.\n\nANATOMICAL ACCURACY:\nReproduce the correct number, arrangement, and direction of toes and claws. The toes must visibly wrap around or grip the twig in a physically believable manner. No missing, extra, duplicated, merged, or deformed toes.\n\nCOMPOSITION & OUTPUT:\n- Exactly one complete bird.\n- Exactly one simple twig.\n- Entire bird and twig visible without cropping.\n- Centered composition.\n- PNG format, exactly 2500 × 2500 pixels.\n- Premium realistic SVG-logo-inspired vector icon.\n- Genuine transparent alpha-channel background.\n- No transparent areas inside the bird or twig.\n- Crisp, clean, professional edges.\n\nNEGATIVE PROMPT:\nMultiple birds, multiple branches, colorful feathers, colored body parts, brown, blue, green, yellow, red, grey background, leaves, flowers, scenery, shadows, gradients, textures, 3D rendering, cartoon style, incorrect gripping posture, floating feet, missing toes, extra toes, duplicated claws, merged feet, twisted legs, deformed beak, incomplete body, cropped bird, blurry outlines, text, watermark, border, white background, fake transparency, checkerboard background.",
       "date": 1798048587724
+    },
+    {
+      "id": "1798048703300a5s7a",
+      "title": "৫। পাখি দাঁড়িয়ে আছে এমন স্টাইল",
+      "category": "Birds",
+      "subcategory": "Black & White Birds",
+      "content": "PROMPT: STANDING POSE\nCreate a premium, highly realistic monochrome vector icon of a ”Bird's Name” standing in a natural resting position.\n\nPOSE & ANATOMY:\nShow the complete bird standing upright in a clear side profile. Both legs should support the body naturally, with the feet resting in a realistic position. The head, long slender curved bill, neck, body, folded wings, and tail must have accurate species-specific proportions.\n\nBLACK & WHITE DESIGN:\nUse exclusively pure black (#000000) and clean white (#FFFFFF) throughout the bird. Create bold black outlines, elegant monochrome line art, realistic feather details, white feather separations, and clean premium vector-style shading. Preserve the bird's natural plumage patterns using only black and white.\n\nANATOMICAL ACCURACY:\nShow the correct number and arrangement of toes and claws on both feet. Every visible toe must be clearly distinguishable and naturally connected to the foot. Maintain accurate leg joints, bill shape, wing structure, and tail feathers.\n\nCOMPOSITION & OUTPUT:\n- Full bird visible from bill to feet.\n- Natural standing posture.\n- Centered composition.\n- PNG format, exactly 2500 × 2500 pixels.\n- Premium realistic SVG-logo-inspired vector icon.\n- Genuine transparent alpha-channel background.\n- No transparency within the bird.\n- High-definition, crisp vector-style outlines.\n\nNEGATIVE PROMPT:\nColored feathers, colored body parts, brown, blue, green, yellow, red, grey background, scenery, grass, ground, shadows, gradients, textures, 3D rendering, cartoon style, unnatural posture, incorrect anatomy, missing toes, extra toes, missing claws, extra claws, merged feet, twisted legs, deformed bill, incomplete wings, cropped bird, blurry outlines, text, watermark, border, white background, fake transparency, checkerboard background.",
+      "date": 1798048703300
     }
   ],
   "categoryTree": [
@@ -335,6 +343,6 @@
   "lockedSubcategories": {
     "Birds::Colorful Birds": "h_wcoy_4"
   },
-  "lastUpdate": "2026-12-23T17:56:27.726Z",
+  "lastUpdate": "2026-12-23T17:58:23.301Z",
   "version": 6
 }
