@@ -191,10 +191,18 @@
           "name": "Silhouette Birds"
         }
       ]
+    },
+    {
+      "name": "Animals",
+      "subs": [
+        {
+          "name": "সাধারণ"
+        }
+      ]
     }
   ],
   "lockedCategories": {},
   "lockedSubcategories": {},
-  "lastUpdate": "2026-12-23T03:34:17.000Z",
+  "lastUpdate": "2026-12-23T03:34:30.788Z",
   "version": 6
 }
