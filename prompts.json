@@ -319,6 +319,14 @@
       "subcategory": "Black & White Birds",
       "content": "PROMPT: FEEDING ITS CHICK\nCreate a premium, highly realistic monochrome vector icon showing an adult ”Bird's Name” feeding its baby chick.\n\nPOSE & ACTION:\nShow one complete adult Slender-billed Curlew and exactly one small chick of the same species. The adult bird should gently lower its bill toward the chick's beak, naturally demonstrating a feeding interaction. The chick should look visibly smaller, with age-appropriate proportions and a natural posture. Their interaction must look realistic and recognizable.\n\nBLACK & WHITE DESIGN:\nBoth birds must be rendered exclusively in pure black (#000000) and clean white (#FFFFFF). Use elegant black outlines, detailed monochrome feather patterns, realistic white feather highlights, and premium vector-style line art. No colored body parts or markings.\n\nANATOMICAL ACCURACY:\nThe adult must have anatomically correct legs, toes, claws, wings, tail, neck, and slender bill. The chick must also have a complete, believable body structure and species-appropriate proportions. Do not add extra birds or duplicate body parts.\n\nCOMPOSITION & OUTPUT:\n- Exactly two birds: one adult and one chick.\n- Both birds completely visible.\n- Natural feeding interaction.\n- A simple nest may be included only if appropriate, rendered in black and white.\n- PNG format, exactly 2500 × 2500 pixels.\n- Premium realistic SVG-logo-inspired vector appearance.\n- Genuine transparent alpha-channel background.\n- No transparent areas within either bird.\n- Clean, sharp, professional outlines.\n\nNEGATIVE PROMPT:\nMore than two birds, extra chicks, colorful feathers, colored body parts, brown, blue, green, yellow, red, grey background, scenery, shadows, gradients, textures, 3D rendering, cartoon style, unnatural feeding interaction, deformed chick, incomplete adult bird, missing legs, extra legs, incorrect toes, missing claws, duplicated body parts, merged beaks, cropped birds, blurry edges, text, watermark, border, white background, fake transparency, checkerboard background.",
       "date": 1798048793244
+    },
+    {
+      "id": "1798048890515mdfqu",
+      "title": "৩। পাখি খাবার খুজছে বা শিকার ধরছে এমন স্টাইল",
+      "category": "Birds",
+      "subcategory": "Black & White Birds",
+      "content": "PROMPT: FINDING FOOD & CATCHING PREY\nCreate a premium, highly realistic monochrome vector icon of a ”Bird's Name” searching for and picking up food.\n\nPOSE & ACTION:\nShow the complete bird in a natural feeding posture, standing with its body slightly inclined forward and its long slender curved bill lowered toward a small food item. The bill should be positioned as if carefully probing or picking up food from the ground. Keep the action realistic and consistent with the species' natural feeding behavior.\n\nBLACK & WHITE DESIGN:\nRender the entire bird exclusively in pure black (#000000) and clean white (#FFFFFF). Use elegant bold black outlines, realistic monochrome feather details, clean white feather highlights, and premium vector-style line art. The food item, if visible, must also use only black and white.\n\nANATOMICAL ACCURACY:\nMaintain the correct species-specific bill shape, neck, body, wings, tail, legs, feet, toes, and claws. Both legs and all visible toes must be anatomically correct, clearly separated, and naturally positioned.\n\nCOMPOSITION & OUTPUT:\n- Complete bird fully visible.\n- Natural feeding action clearly recognizable.\n- Only the bird and a small food item may be visible.\n- No unnecessary environmental elements.\n- PNG format, exactly 2500 × 2500 pixels.\n- Premium realistic SVG-logo-inspired vector icon.\n- Genuine transparent alpha-channel background.\n- No transparent areas inside the bird or food item.\n- Crisp, clean edges.\n\nNEGATIVE PROMPT:\nColorful bird, colored feathers, colored food, brown, blue, green, yellow, red, grey background, scenery, grass, soil, landscape, shadows, gradients, textures, 3D rendering, cartoon style, unnatural feeding posture, incorrect bill shape, deformed neck, missing legs, extra legs, missing toes, extra toes, duplicated claws, merged feet, incomplete body, cropped bird, blurry outlines, text, watermark, border, white background, fake transparency, checkerboard background.",
+      "date": 1798048890515
     }
   ],
   "categoryTree": [
@@ -351,6 +359,6 @@
   "lockedSubcategories": {
     "Birds::Colorful Birds": "h_wcoy_4"
   },
-  "lastUpdate": "2026-12-23T17:59:53.245Z",
+  "lastUpdate": "2026-12-23T18:01:30.517Z",
   "version": 6
 }
