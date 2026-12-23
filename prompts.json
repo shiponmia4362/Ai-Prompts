@@ -1,14 +1,6 @@
 {
   "prompts": [
     {
-      "id": "17946641802995j2jc",
-      "title": "Realistic colorful Birds Title and Keywords Prompt:",
-      "category": "Birds",
-      "subcategory": "সাধারণ",
-      "content": "Create a professional, SEO-friendly title and 50 keywords for Adobe Stock, based on a specific bird. The details and requirements are as follows:\nThis will be created as a \"Vector Pack.\"\nBird Name: ‘Slender-billed Curlew’\nPoses: Walking, flying, standing, foraging/hunting, feeding chicks, perching on a branch; also, a scene featuring a male and female bird perched side-by-side on a branch, displaying affection toward each other.\nStyles: Realistic colorful, black and white, and silhouette vectors.\nNote: Since this prompt will be used for various bird species, please ensure that a unique title and a distinct set of 50 SEO-friendly keywords are provided for each individual bird.",
-      "date": 1794664424428
-    },
-    {
       "id": "1794664495259jxur9",
       "title": "7. The male and female birds are standing and loving on a Twig/ Realistic silhouette Black Vector Birds Prompt:",
       "category": "Birds",
@@ -386,6 +378,6 @@
   "lockedSubcategories": {
     "Birds::Colorful Birds": "h_wcoy_4"
   },
-  "lastUpdate": "2026-12-23T18:06:55.421Z",
+  "lastUpdate": "2026-12-23T18:07:30.631Z",
   "version": 6
 }
