@@ -357,6 +357,9 @@
         },
         {
           "name": "Silhouette Birds"
+        },
+        {
+          "name": "Title & Keywords"
         }
       ]
     },
@@ -375,6 +378,6 @@
   "lockedSubcategories": {
     "Birds::Colorful Birds": "h_wcoy_4"
   },
-  "lastUpdate": "2026-12-23T18:04:48.126Z",
+  "lastUpdate": "2026-12-23T18:05:55.855Z",
   "version": 6
 }
