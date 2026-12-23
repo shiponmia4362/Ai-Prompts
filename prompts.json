@@ -201,10 +201,12 @@
       ]
     }
   ],
-  "lockedCategories": {},
+  "lockedCategories": {
+    "Birds": "h_wcoy_4"
+  },
   "lockedSubcategories": {
     "Birds::Colorful Birds": "h_wcoy_4"
   },
-  "lastUpdate": "2026-12-23T03:35:27.215Z",
+  "lastUpdate": "2026-12-23T05:21:15.030Z",
   "version": 6
 }
